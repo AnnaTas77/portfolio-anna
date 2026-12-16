@@ -20,7 +20,7 @@ Welcome to my Portfolio website – built with a powerful stack that includes Re
 
 ## Key Features
 
--   🚀 **Cutting-Edge Technology:** The Portfolio website is powered by a robust tech stack, resulting in a seamless and visually appealing experience.
+-   🚀 **Tech Stack:** The Portfolio website is powered by a robust tech stack, resulting in a seamless and visually appealing experience.
 
 -   📱 **Fully Responsive:** I've taken the extra effort to ensure that the website functions smoothly on various devices and screen sizes.
 
